@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Contacto | Hollow Knight</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header><h1>Contacto con Hallownest</h1></header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li>
+                    <a href="#">Mundo ▼</a>
+                    <ul>
+                        <li><a href="historia.html">Historia</a></li>
+                        <li><a href="mapas.html">Mapas</a></li>
+                        <li><a href="personajes.html">NPCs</a></li>
+                        <li><a href="dlc.html">Contenido DLC</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Diario ▼</a>
+                    <ul>
+                        <li><a href="jefes.html">Jefes</a></li>
+                        <li><a href="enemigos.html">Enemigos</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">Equipo ▼</a>
+                    <ul>
+                        <li><a href="amuletos.html">Amuletos</a></li>
+                        <li><a href="habilidades.html">Habilidades</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2 class="anim-glow" style="margin-bottom: 30px">
+                Envía tus Notas
+            </h2>
+            <div class="form-container">
+                <form action="#" method="get">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nombre del Explorador</label>
+                            <input
+                                type="text"
+                                required
+                                placeholder="Ej: Quirrel"
+                            />
+                        </div>
+                        <div class="form-group">
+                            <label>Email de Contacto</label>
+                            <input
+                                type="email"
+                                required
+                                placeholder="correo@reino.com"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Asunto de la Crónica</label>
+                        <select>
+                            <option value="1">Avistamiento de Jefe</option>
+                            <option value="2">Error en el Mapa</option>
+                            <option value="3">Lore del Reino</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Contenido del Mensaje</label>
+                        <textarea
+                            rows="5"
+                            placeholder="Escribe tus observaciones aquí..."
+                        ></textarea>
+                    </div>
+
+                    <div class="selection-container">
+                        <div class="options-column">
+                            <label>Zonas Mapeadas:</label>
+                            <label class="option-item"
+                                ><input type="checkbox" name="z1" /> Cruces
+                                Olvidados</label
+                            >
+                            <label class="option-item"
+                                ><input type="checkbox" name="z2" /> Ciudad de
+                                Lágrimas</label
+                            >
+                            <label class="option-item"
+                                ><input type="checkbox" name="z3" /> Nido
+                                Profundo</label
+                            >
+                        </div>
+                        <div class="options-column">
+                            <label>Dificultad de la Partida:</label>
+                            <label class="option-item"
+                                ><input type="radio" name="dif" value="n" />
+                                Clásica</label
+                            >
+                            <label class="option-item"
+                                ><input type="radio" name="dif" value="s" />
+                                Alma de Acero</label
+                            >
+                            <label class="option-item"
+                                ><input type="radio" name="dif" value="g" />
+                                Godmaster</label
+                            >
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button type="submit" class="btn btn-submit">
+                            Enviar al Diario
+                        </button>
+                        <button type="reset" class="btn btn-reset">
+                            Borrar Datos
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </main>
+        <footer><p>2026 Hollow Knight Guía &copy; Definitiva</p></footer>
+    </body>
+</html>
