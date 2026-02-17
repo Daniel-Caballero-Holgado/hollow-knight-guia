@@ -93,7 +93,6 @@ nav ul li a {
     font-size: 0.85rem;
     letter-spacing: 2px;
     transition: all 0.3s ease;
-    border-bottom: 2px solid transparent;
 }
 
 nav ul li a:hover {
@@ -123,7 +122,6 @@ nav ul li:hover ul {
 
 nav ul li ul li a {
     padding: 15px 20px;
-    border-bottom: 1px solid #1a1a1a;
     text-transform: none;
 }
 
@@ -340,10 +338,15 @@ main {
     transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
+.charm-slot:hover {
+    border-color: #3498db;
+    transform: scale(1.15);
+}
+
 .charms-detail-viewer {
     position: relative;
     width: 100%;
-    min-height: 300px;
+    min-height: 350px;
     background: #0a0a0c;
     border: 1px solid #34495e;
     border-radius: 8px;
@@ -368,6 +371,19 @@ main {
     display: flex;
     z-index: 5;
     animation: zoomIn 0.4s ease forwards;
+}
+
+.charm-info img {
+    max-width: 100px;
+    max-height: 100px;
+    margin-bottom: 15px;
+}
+
+.muescas {
+    margin-top: 10px;
+    color: #f1c40f;
+    letter-spacing: 2px;
+    font-weight: bold;
 }
 
 .diario-container {
@@ -414,6 +430,7 @@ main {
     border: 1px solid #333;
     border-radius: 8px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+    margin: 0 auto;
 }
 
 form {
@@ -425,6 +442,13 @@ form {
 .form-row {
     display: flex;
     gap: 25px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
 }
 
 input,
@@ -453,6 +477,11 @@ textarea {
     background: #34495e;
     color: #fff;
     border: none;
+}
+
+.btn-submit:hover {
+    background: #3498db;
+    box-shadow: 0 0 15px rgba(52, 152, 219, 0.5);
 }
 
 .anim-float {
@@ -514,21 +543,21 @@ footer {
 
     nav ul {
         flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li {
+        width: 100%;
+        text-align: center;
     }
 
     nav ul li a {
         padding: 15px;
-        text-align: center;
     }
 
     nav ul li ul {
         position: static;
         width: 100%;
-        display: none;
-    }
-
-    nav ul li:hover ul {
-        display: flex;
     }
 
     .slider-container {
@@ -575,5 +604,9 @@ footer {
     .charm-slot {
         width: 55px;
         height: 55px;
+    }
+
+    .charms-detail-viewer {
+        min-height: 400px;
     }
 }
