@@ -168,10 +168,10 @@ main {
 }
 
 .slider-wrapper img {
-    width: auto;
-    max-width: 20%;
-    height: auto;
-    max-height: 100%;
+    flex: 0 0 20%;
+    width: 20%;
+    min-width: 20%;
+    height: 100%;
     object-fit: cover;
     filter: brightness(0.85);
 }
